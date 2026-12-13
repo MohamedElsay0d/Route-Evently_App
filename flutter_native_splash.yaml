@@ -1,0 +1,20 @@
+flutter_native_splash:
+
+  color: "#F2FEFF"  
+  color_dark: "#101127"
+  image:                assets/images/PNG/splash/logo4X.png
+  image_dark:          assets/images/PNG/splash/logo4X.png
+  branding:      assets/images/PNG/splash/branding.png
+  branding_mode: bottom                
+  branding_bottom_padding: 24          
+  branding_bottom_padding_android: 24  
+  branding_bottom_padding_ios: 24      
+  fullscreen: true                
+  
+  #! ANDROID 12+ configuration:
+  android_12:
+    color: "#F2FEFF"
+    color_dark: "#101127"
+    image: assets/images/PNG/splash/logoV12.png    
+    image_dark: assets/images/PNG/splash/logoV12Dark.png  
+    branding:      assets/images/PNG/splash/branding.png
